@@ -50,4 +50,12 @@
 - [x] Push database schema to production
 - [x] Create seed data for testing
 - [x] Test all CRUD operations
-- [ ] Create project checkpoint
+- [x] Create project checkpoint
+
+## New Features
+
+### Dark Mode
+- [x] Enable theme switching in App.tsx
+- [x] Add theme toggle button in dashboard layout
+- [x] Test dark mode across all pages
+- [ ] Create checkpoint with dark mode support
